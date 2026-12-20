@@ -1,6 +1,6 @@
 # k-verify-freeze
 
-K0867 · 规则摘要冻结 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0867 · 规则摘要冻结 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 验证规则摘要冻结器，对规则文本计算确定性 FNV-1a 摘要并与预期冻结指纹比对，任何静默篡改或空规则立即告警。
 
@@ -11,7 +11,7 @@ K0867 · 规则摘要冻结 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_freeze;`：
 
 ```sh
-k add kense-labs/k-verify-freeze --version "^0.1.0"
+k add kense-labs/k-verify-freeze --version "^0.1.1"
 k lock
 k audit
 ```
