@@ -1,7 +1,7 @@
 namespace verify_freeze;
 
 import std;
-import .internal.core;
+import .internal.verify_freeze_core;
 
 struct FreezeResult {
     ok:     bool = false,
@@ -20,7 +20,7 @@ fn freeze_rules(rules: const u8[:], expected_digest: i64) -> FreezeResult {
     if rules.len == 0 || expected_digest < 0 {
         return FreezeResult { ok: false, rc: 1, digest: 0 };
     }
-    let digest = core::fnv1a_32(rules);
+    let digest = verify_freeze_core::fnv1a_32(rules);
     if expected_digest != 0 && digest != expected_digest {
         return FreezeResult { ok: false, rc: 2, digest: digest };
     }

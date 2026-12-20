@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_freeze_core;
 
 import std;
 
