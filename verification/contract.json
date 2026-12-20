@@ -1,0 +1,8 @@
+{
+  "scope": "验证规则摘要冻结器，对规则文本计算确定性 FNV-1a 摘要并与预期冻结指纹比对，任何静默篡改或空规则立即告警。",
+  "domain": "规则内容 × 期望摘要匹配/篡改/首次冻结模式共 24 组摘要验证。",
+  "mutant": [
+    "    if expected_digest != 0 && digest != expected_digest {",
+    "    if false && expected_digest != 0 && digest != expected_digest {"
+  ]
+}
