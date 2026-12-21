@@ -9,14 +9,14 @@ struct FreezeResult {
     digest: i64  = 0,
 }
 
-fn freeze_diagnostic(rc: i64) -> const u8[:] {
+inline fn freeze_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_rule_payload"; }
     if rc == 2 { return "frozen_rule_digest_mismatch"; }
     return "unknown_error";
 }
 
-fn freeze_rules(rules: const u8[:], expected_digest: i64) -> FreezeResult {
+inline fn freeze_rules(rules: const u8[:], expected_digest: i64) -> FreezeResult {
     if rules.len == 0 || expected_digest < 0 {
         return FreezeResult { ok: false, rc: 1, digest: 0 };
     }
